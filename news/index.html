@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>最新消息・產業觀點 | WaveEC 崴富國際</title>
 <meta name="description" content="崴富國際最新消息、產業觀點與品牌動態。涵蓋半導體、AI、職場穿搭等精選文章。">
-<link rel="canonical" href="https://www.wavecorp1.com/news/">
+<link rel="canonical" href="https://wavecorp1.com/news/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Noto+Sans+TC:wght@300;400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -146,7 +146,7 @@ function renderPosts(posts, append) {
     const excerptHTML = (p.content||'').includes(MARKER)
       ? (p.content||'').split(MARKER)[0]
       : stripTags((p.content||'').slice(0,200)) + '…';
-    return `<a class="blog-card" href="/news/${encodeURIComponent(p.slug)}.html">
+    return `<a class="blog-card" href="/news/${encodeURIComponent(p.slug)}">
       <div class="blog-card-img-placeholder">📰</div>
       <div class="blog-card-body">
         <div class="blog-card-meta">
