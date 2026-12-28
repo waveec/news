@@ -104,13 +104,55 @@ footer{background:#0d0d0d;padding:30px 40px;display:flex;align-items:center;just
 .back-to-top{position:fixed;bottom:32px;right:32px;width:44px;height:44px;background:var(--navy);color:var(--gold);border:none;border-radius:50%;font-size:22px;cursor:pointer;display:none;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(0,0,0,0.2);transition:all 0.2s;z-index:999;}
 .back-to-top:hover{background:var(--gold);color:var(--navy);transform:translateY(-2px);}
 @media(max-width:700px){nav{padding:0 20px;}.wrap{padding:40px 20px 80px;}.article-nav{flex-direction:column;}footer{flex-direction:column;gap:12px;padding:24px 20px;}.back-to-top{bottom:20px;right:20px;}}
+/* blog-side */
+.nav-back{font-size:16px;color:var(--navy);background:var(--gold);padding:9px 22px;border-radius:999px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(201,169,110,0.45);transition:all 0.2s;}
+.nav-back:hover{opacity:1;background:var(--navy);color:var(--gold);}
+.layout{max-width:1120px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:32px;align-items:start;}
+.layout>.wrap{max-width:780px;width:100%;margin:0;padding:60px 0 100px;}
+.side{position:sticky;top:88px;margin-top:60px;}
+.side-card{background:#fff;border:1px solid var(--mist);border-radius:16px;overflow:hidden;box-shadow:0 14px 36px rgba(26,26,46,0.09);}
+.side-title{background:linear-gradient(135deg,#1a1a2e,#2d2d4d);color:#e8d5aa;font-family:'Playfair Display','Noto Sans TC',serif;font-size:16px;font-weight:700;letter-spacing:4px;padding:18px 22px;border-bottom:2px solid var(--gold);}
+.side-home{display:flex;align-items:center;gap:10px;padding:16px 22px 6px;color:var(--navy);font-size:16px;font-weight:700;text-decoration:none;}
+.side-home:hover{color:var(--gold);}
+.side-home svg{width:18px;height:18px;flex:none;stroke:var(--gold);}
+.side-tree{list-style:none;margin:0 0 0 30px;padding:0 14px 18px 0;}
+.side-tree li{position:relative;padding:3px 0 3px 20px;margin:0;}
+.side-tree li::before{content:'';position:absolute;left:0;top:0;bottom:0;border-left:1px solid rgba(201,169,110,0.6);}
+.side-tree li:last-child::before{bottom:50%;}
+.side-tree li::after{content:'';position:absolute;left:0;top:50%;width:14px;border-top:1px solid rgba(201,169,110,0.6);}
+.side-tree a{display:block;padding:9px 12px;border-radius:8px;color:var(--steel);font-size:15px;text-decoration:none;transition:all 0.2s;}
+.side-tree a:hover{background:rgba(201,169,110,0.14);color:var(--navy);transform:translateX(2px);}
+.side-tree a.on{background:var(--navy);color:#e8d5aa;font-weight:700;}
+@media(max-width:960px){
+.layout{display:block;padding:0;}
+.side{position:static;margin:20px 20px 0;}
+.layout>.wrap{max-width:780px;margin:0 auto;padding:32px 20px 80px;}
+.side-title{display:none;}
+.side-home{padding:14px 16px 8px;}
+.side-tree{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0 16px 14px;}
+.side-tree li{padding:0;}
+.side-tree li::before,.side-tree li::after{display:none;}
+.side-tree a{border:1px solid var(--mist);padding:6px 14px;border-radius:999px;font-size:14px;}
+}
 </style>
 </head>
 <body>
 <nav>
   <a href="https://wavecorp1.com" class="nav-logo">WA<span>V</span>E</a>
-  <a href="https://wavecorp1.com/#blog" class="nav-back">← 返回最新消息</a>
+  <a href="https://wavecorp1.com/" class="nav-back">← 回首頁</a>
 </nav>
+<div class="layout">
+<aside class="side">
+  <div class="side-card">
+    <div class="side-title">文章分類</div>
+    <a class="side-home" href="https://wavecorp1.com/"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>首頁</a>
+    <ul class="side-tree">
+      <li><a href="https://wavecorp1.com/news/?cat=%E9%9B%BB%E5%95%86%E7%9F%A5%E8%AD%98" data-side="電商知識">電商知識</a></li>
+      <li><a href="https://wavecorp1.com/news/?cat=%E5%89%B5%E6%A5%AD%E7%B6%93%E7%87%9F" data-side="創業經營">創業經營</a></li>
+      <li><a href="https://wavecorp1.com/news/?cat=AI%E6%96%B0%E8%81%9E" data-side="AI新聞">AI新聞</a></li>
+    </ul>
+  </div>
+</aside>
 <div class="wrap">
   <div class="meta">
     <span>2026-05-21</span>
@@ -121,7 +163,7 @@ footer{background:#0d0d0d;padding:30px 40px;display:flex;align-items:center;just
   <div class="divider"></div>
   <div class="content"><div class="toc-box">
   <div class="toc-header">
-    <span>Table of Contents</span>
+    <span>文章目錄</span>
     <button class="toc-toggle" onclick="this.closest('.toc-box').classList.toggle('toc-collapsed')" title="展開／收合">☰</button>
   </div>
   <ol class="toc-list"><li><a href="#toc-h2-1">1. 免燙襯衫是什麼？真的不用燙嗎？</a></li>
@@ -244,6 +286,7 @@ footer{background:#0d0d0d;padding:30px 40px;display:flex;align-items:center;just
 
 <p>下次站在衣櫃前，希望你能自信地拿起那件不需要熨斗的衫，然後把那十五分鐘留給自己。</p></div>
   <div class="article-nav" id="articleNav" style="display:none;"></div>
+</div>
 </div>
 <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="回到最上方">&#8679;</button>
 <footer>
