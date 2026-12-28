@@ -7,18 +7,19 @@
 <meta name="description" content="崴富國際最新消息、產業觀點與品牌動態。涵蓋半導體、AI、職場穿搭等精選文章。">
 <link rel="canonical" href="https://wavecorp1.com/news/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Noto+Sans+TC:wght@300;400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<!-- 2026/12/28 11:01 字型改用裝置內建中文字、英文字型改為不擋畫面 -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{--navy:#1a1a2e;--gold:#c9a96e;--gold-light:#e8d5aa;--paper:#f7f5f0;--steel:#4a5568;--mist:#e8e4dc;--white:#ffffff;}
 *{box-sizing:border-box;margin:0;padding:0;}
-body{font-family:'Noto Sans TC',sans-serif;background:var(--paper);color:#2d2d2d;}
+body{font-family:'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif;background:var(--paper);color:#2d2d2d;}
 nav{position:sticky;top:0;z-index:100;background:rgba(247,245,240,0.95);backdrop-filter:blur(16px);border-bottom:1px solid rgba(201,169,110,0.2);padding:0 40px;height:64px;display:flex;align-items:center;justify-content:space-between;}
 .nav-logo{font-family:'Playfair Display',serif;font-weight:900;font-size:20px;color:var(--navy);text-decoration:none;letter-spacing:2px;}
-.nav-logo span{color:var(--gold);}
+.nav-logo span{color:#9a7a3a;}
 .nav-back{font-size:13px;color:var(--gold);font-weight:700;text-decoration:none;}
 .nav-back:hover{opacity:0.7;}
 .hero{padding:80px 40px 60px;text-align:center;max-width:800px;margin:0 auto;}
-.about-label{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:16px;}
+.about-label{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:3px;color:#80601f;text-transform:uppercase;margin-bottom:16px;}
 .hero h1{font-family:'Playfair Display',serif;font-size:clamp(32px,5vw,52px);font-weight:900;color:var(--navy);line-height:1.2;margin-bottom:16px;}
 .hero p{font-size:16px;color:var(--steel);line-height:1.8;}
 .gold-divider{width:60px;height:2px;background:var(--gold);margin:24px auto 0;}
@@ -31,11 +32,11 @@ nav{position:sticky;top:0;z-index:100;background:rgba(247,245,240,0.95);backdrop
 .blog-card:hover{border-color:var(--gold-light);transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,0.07);}
 .blog-card-img-placeholder{width:100%;height:180px;background:linear-gradient(135deg,#1a1a2e 0%,#0f3460 100%);display:flex;align-items:center;justify-content:center;font-size:48px;}
 .blog-card-body{padding:20px 22px 22px;}
-.blog-card-meta{font-size:11px;color:var(--gold);letter-spacing:0.5px;margin-bottom:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+.blog-card-meta{font-size:11px;color:#80601f;letter-spacing:0.5px;margin-bottom:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
 .blog-card-cat{background:rgba(201,169,110,0.12);padding:2px 8px;border-radius:4px;font-size:10px;letter-spacing:0.5px;border:1px solid rgba(201,169,110,0.25);}
 .blog-card-title{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--navy);line-height:1.4;margin-bottom:10px;}
 .blog-card-excerpt{font-size:13px;color:var(--steel);line-height:1.7;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
-.blog-card-readmore{display:inline-block;margin-top:14px;font-size:12px;color:var(--gold);font-weight:700;letter-spacing:0.5px;}
+.blog-card-readmore{display:inline-block;margin-top:14px;font-size:12px;color:#80601f;font-weight:700;letter-spacing:0.5px;}
 .load-more-wrap{text-align:center;margin-top:52px;}
 .load-more-btn{display:inline-block;padding:14px 48px;background:var(--navy);color:var(--gold);font-size:14px;font-weight:700;letter-spacing:1px;border-radius:6px;border:none;cursor:pointer;transition:all 0.2s;font-family:'Noto Sans TC',sans-serif;}
 .load-more-btn:hover{background:var(--gold);color:var(--navy);transform:translateY(-2px);}
@@ -46,7 +47,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(247,245,240,0.95);backdrop
 footer{background:#0d0d0d;padding:30px 40px;display:flex;align-items:center;justify-content:space-between;}
 .f-logo{font-family:'Playfair Display',serif;font-size:18px;font-weight:900;color:#fff;}
 .f-logo span{color:var(--gold);}
-.f-copy{font-size:11px;color:rgba(255,255,255,0.3);}
+.f-copy{font-size:11px;color:rgba(255,255,255,0.55);}
 @media(max-width:700px){nav{padding:0 20px;}.wrap{padding:20px 20px 60px;}.hero{padding:60px 20px 40px;}footer{flex-direction:column;gap:12px;padding:24px 20px;}}
 /* blog-side */
 .nav-back{font-size:16px;color:var(--navy);background:var(--gold);padding:9px 22px;border-radius:999px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(201,169,110,0.45);transition:all 0.2s;}
@@ -55,7 +56,7 @@ footer{background:#0d0d0d;padding:30px 40px;display:flex;align-items:center;just
 .layout>.wrap{max-width:780px;width:100%;margin:0;padding:60px 0 100px;}
 .side{position:sticky;top:88px;margin-top:60px;}
 .side-card{background:#fff;border:1px solid var(--mist);border-radius:16px;overflow:hidden;box-shadow:0 14px 36px rgba(26,26,46,0.09);}
-.side-title{background:linear-gradient(135deg,#1a1a2e,#2d2d4d);color:#e8d5aa;font-family:'Playfair Display','Noto Sans TC',serif;font-size:16px;font-weight:700;letter-spacing:4px;padding:18px 22px;border-bottom:2px solid var(--gold);}
+.side-title{background:linear-gradient(135deg,#1a1a2e,#2d2d4d);color:#e8d5aa;font-family:'Playfair Display','PingFang TC','Noto Sans TC','Microsoft JhengHei',serif;font-size:16px;font-weight:700;letter-spacing:4px;padding:18px 22px;border-bottom:2px solid var(--gold);}
 .side-home{display:flex;align-items:center;gap:10px;padding:16px 22px 6px;color:var(--navy);font-size:16px;font-weight:700;text-decoration:none;}
 .side-home:hover{color:var(--gold);}
 .side-home svg{width:18px;height:18px;flex:none;stroke:var(--gold);}
@@ -108,7 +109,7 @@ footer{background:#0d0d0d;padding:30px 40px;display:flex;align-items:center;just
     </ul>
   </div>
 </aside>
-<div class="wrap">
+<main class="wrap">
   <div class="filter-bar" id="filterBar">
     <button class="filter-btn active" data-cat="">全部</button>
   </div>
@@ -116,7 +117,7 @@ footer{background:#0d0d0d;padding:30px 40px;display:flex;align-items:center;just
   <div class="load-more-wrap" id="loadMoreWrap" style="display:none;">
     <button class="load-more-btn" id="loadMoreBtn" onclick="loadMore()">載入更多文章</button>
   </div>
-</div>
+</main>
 
 </div>
 

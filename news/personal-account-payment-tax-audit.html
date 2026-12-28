@@ -119,18 +119,19 @@
 </script>
 <link rel="canonical" href="https://wavecorp1.com/news/personal-account-payment-tax-audit">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<!-- 2026/12/28 11:01 字型改用裝置內建中文字、英文字型改為不擋畫面 -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root { --navy:#1a1a2e; --gold:#c9a96e; --paper:#f7f5f0; --steel:#4a5568; --mist:#e8e4dc; }
 *{box-sizing:border-box;margin:0;padding:0;}
-body{font-family:'Noto Sans TC',sans-serif;background:var(--paper);color:#2d2d2d;}
+body{font-family:'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif;background:var(--paper);color:#2d2d2d;}
 nav{position:sticky;top:0;z-index:100;background:rgba(247,245,240,0.95);backdrop-filter:blur(16px);border-bottom:1px solid rgba(201,169,110,0.2);padding:0 40px;height:64px;display:flex;align-items:center;justify-content:space-between;}
 .nav-logo{font-family:'Playfair Display',serif;font-weight:900;font-size:20px;color:var(--navy);text-decoration:none;letter-spacing:2px;}
-.nav-logo span{color:var(--gold);}
+.nav-logo span{color:#9a7a3a;}
 .nav-back{font-size:13px;color:var(--gold);font-weight:700;text-decoration:none;}
 .nav-back:hover{opacity:0.7;}
 .wrap{max-width:780px;margin:0 auto;padding:60px 40px 100px;}
-.meta{font-size:12px;color:var(--gold);letter-spacing:1px;margin-bottom:16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;}
+.meta{font-size:12px;color:#80601f;letter-spacing:1px;margin-bottom:16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;}
 .cat{background:rgba(201,169,110,0.12);padding:3px 10px;border-radius:4px;border:1px solid rgba(201,169,110,0.25);}
 h1{font-family:'Playfair Display',serif;font-size:clamp(28px,5vw,44px);font-weight:900;color:var(--navy);line-height:1.2;margin-bottom:32px;}
 .divider{height:2px;background:linear-gradient(to right,var(--gold),transparent);margin-bottom:40px;opacity:0.4;}
@@ -139,7 +140,7 @@ h1{font-family:'Playfair Display',serif;font-size:clamp(28px,5vw,44px);font-weig
 .content h3{font-family:'Playfair Display',serif;font-size:20px;color:var(--navy);margin:24px 0 10px;}
 .content p{margin-bottom:20px;}
 .content img{max-width:100%;border-radius:10px;margin:20px 0;display:block;}
-.content a{color:var(--gold);}
+.content a{color:#80601f;}
 .content blockquote{border-left:3px solid var(--gold);padding:12px 20px;background:rgba(201,169,110,0.06);border-radius:0 8px 8px 0;margin:24px 0;font-style:italic;color:var(--steel);}
 .content ul,.content ol{padding-left:24px;margin-bottom:20px;}
 .content li{margin-bottom:6px;}
@@ -155,13 +156,13 @@ h1{font-family:'Playfair Display',serif;font-size:clamp(28px,5vw,44px);font-weig
 .article-nav{display:flex;justify-content:space-between;gap:20px;margin-top:60px;padding-top:40px;border-top:1px solid var(--mist);}
 .article-nav a{flex:1;padding:20px;background:#fff;border:1px solid var(--mist);border-radius:12px;text-decoration:none;transition:all 0.2s;}
 .article-nav a:hover{border-color:var(--gold);transform:translateY(-2px);}
-.nav-label{font-size:11px;color:var(--gold);letter-spacing:1px;margin-bottom:6px;}
+.nav-label{font-size:11px;color:#80601f;letter-spacing:1px;margin-bottom:6px;}
 .nav-title{font-size:14px;font-weight:700;color:var(--navy);line-height:1.4;}
 .next{text-align:right;}
 footer{background:#0d0d0d;padding:30px 40px;display:flex;align-items:center;justify-content:space-between;}
 .f-logo{font-family:'Playfair Display',serif;font-size:18px;font-weight:900;color:#fff;}
 .f-logo span{color:var(--gold);}
-.f-copy{font-size:11px;color:rgba(255,255,255,0.3);}
+.f-copy{font-size:11px;color:rgba(255,255,255,0.55);}
 .back-to-top{position:fixed;bottom:32px;right:32px;width:44px;height:44px;background:var(--navy);color:var(--gold);border:none;border-radius:50%;font-size:22px;cursor:pointer;display:none;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(0,0,0,0.2);transition:all 0.2s;z-index:999;}
 .back-to-top:hover{background:var(--gold);color:var(--navy);transform:translateY(-2px);}
 @media(max-width:700px){nav{padding:0 20px;}.wrap{padding:40px 20px 80px;}.article-nav{flex-direction:column;}footer{flex-direction:column;gap:12px;padding:24px 20px;}.back-to-top{bottom:20px;right:20px;}}
@@ -172,7 +173,7 @@ footer{background:#0d0d0d;padding:30px 40px;display:flex;align-items:center;just
 .layout>.wrap{max-width:780px;width:100%;margin:0;padding:60px 0 100px;}
 .side{position:sticky;top:88px;margin-top:60px;}
 .side-card{background:#fff;border:1px solid var(--mist);border-radius:16px;overflow:hidden;box-shadow:0 14px 36px rgba(26,26,46,0.09);}
-.side-title{background:linear-gradient(135deg,#1a1a2e,#2d2d4d);color:#e8d5aa;font-family:'Playfair Display','Noto Sans TC',serif;font-size:16px;font-weight:700;letter-spacing:4px;padding:18px 22px;border-bottom:2px solid var(--gold);}
+.side-title{background:linear-gradient(135deg,#1a1a2e,#2d2d4d);color:#e8d5aa;font-family:'Playfair Display','PingFang TC','Noto Sans TC','Microsoft JhengHei',serif;font-size:16px;font-weight:700;letter-spacing:4px;padding:18px 22px;border-bottom:2px solid var(--gold);}
 .side-home{display:flex;align-items:center;gap:10px;padding:16px 22px 6px;color:var(--navy);font-size:16px;font-weight:700;text-decoration:none;}
 .side-home:hover{color:var(--gold);}
 .side-home svg{width:18px;height:18px;flex:none;stroke:var(--gold);}
@@ -214,7 +215,7 @@ footer{background:#0d0d0d;padding:30px 40px;display:flex;align-items:center;just
     </ul>
   </div>
 </aside>
-<div class="wrap">
+<main class="wrap">
   <div class="meta">
     <span>2026-12-28</span>
     <span class="cat">創業經營</span>
@@ -327,7 +328,7 @@ footer{background:#0d0d0d;padding:30px 40px;display:flex;align-items:center;just
 <p>注意：本文是一般整理，不是針對您個案的稅務意見。</p>
 <p>規定可以查原文。<a href="https://law-out.mof.gov.tw/LawContent.aspx?id=GL011192" target="_blank" rel="noopener">高頻交易資料作業規範</a>、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340080" target="_blank" rel="noopener">營業稅法</a>第45、51條、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340001" target="_blank" rel="noopener">稅捐稽徵法</a>第21、48條之1，以及<a href="https://www.etax.nat.gov.tw/etwmain/tax-info/network-transaction-taxtation-area/press/PEwQK1V" target="_blank" rel="noopener">營業稅起徵點調高的公告</a>。</p></div>
   <div class="article-nav" id="articleNav" style="display:none;"></div>
-</div>
+</main>
 </div>
 <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="回到最上方">&#8679;</button>
 <footer>
